@@ -1,0 +1,6 @@
+@C6_HostAddress = http://localhost:5197
+
+GET {{C6_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
